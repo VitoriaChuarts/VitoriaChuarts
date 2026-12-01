@@ -14,6 +14,12 @@ I started as a full stack developer, then kept asking what happens when someone 
 <img src="radar.svg" alt="Radar with nine projects: two I build, two I break, five I catch" width="100%">
 </div>
 
+<div align="center">
+<img src="catch.svg" alt="Animated sample log: a port scan and SSH logins are caught, a detection rule fires, the source is blocked" width="100%">
+</div>
+
+The log above is sample output with a made-up attacker, but it follows the path my tools take: sensors report, the SIEM correlates, a rule fires, the source gets blocked.
+
 | | Where to look |
 |---|---|
 | **I build** | [production-orders](https://github.com/VitoriaChuarts/projeto-ordens-producao) · [ctf-backdoor](https://github.com/VitoriaChuarts/ctf-backdoor) |
@@ -23,7 +29,7 @@ I started as a full stack developer, then kept asking what happens when someone 
 The five on the last row feed each other: the honeypot, the packet watcher and the phishing analyzer send their findings to the mini-SIEM, and the detection lab turns what they see into rules.
 
 <div align="center">
-<img src="sobre.svg" alt="Name, location, studies, certification, languages and stack" width="100%">
+<img src="ficha.svg" alt="Name, location, studies, certification, languages and stack" width="100%">
 </div>
 
 I’m open to relocation and can start moving right away. Write to me: [vitoriachuarts@icloud.com](mailto:vitoriachuarts@icloud.com) or [LinkedIn](https://www.linkedin.com/in/vitória-chuarts-687b26191).
